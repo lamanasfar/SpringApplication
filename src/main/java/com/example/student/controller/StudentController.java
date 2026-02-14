@@ -28,10 +28,13 @@ public class StudentController {
     public StudentEntity getStudentById(@PathVariable Integer id) {
         return studentService.getStudentById(id);
     }
+
+    @PutMapping
     public void updateStudentById(@PathVariable Integer id, StudentEntity newStudentEntity) {
         studentService.updateStudentById(id, newStudentEntity);
 
     }
+    @DeleteMapping
     public void deleteStudentById(@PathVariable Integer id) {
         studentService.deleteStudentById(id);
     }
