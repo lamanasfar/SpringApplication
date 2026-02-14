@@ -19,7 +19,7 @@ public class StudentService {
         students.add(studentEntity);
     }
     public void deleteStudentById(Integer id) {
-        students.remove(id.byteValue());
+        students.remove(id.intValue());
     }
     public void updateStudentById(Integer id,StudentEntity newstudentEntity) {
         var entity = students.get(id);
